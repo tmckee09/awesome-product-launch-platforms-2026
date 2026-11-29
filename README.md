@@ -16,6 +16,7 @@
 * [Launching Next](https://www.launchingnext.com) – List your project for free exposure.
 * [Open Launch](https://open-launch.com/) - Opensource alternative to ProductHunt `(Free)`
 * [PeerPush](https://peerpush.net/) - Get instant visibility for your product. Be discovered by people who care now. `(Free)`
+* [Startup Buffer](https://startupbuffer.com/site/submit) – Startup directory with 33,000+ listings by market and country. `(Free)`
 
 #### 👾 Our favorite Starting Launch Platform: Crowdstax
 

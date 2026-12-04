@@ -16,6 +16,7 @@
 * [Launching Next](https://www.launchingnext.com) – List your project for free exposure.
 * [Open Launch](https://open-launch.com/) - Opensource alternative to ProductHunt `(Free)`
 * [PeerPush](https://peerpush.net/) - Get instant visibility for your product. Be discovered by people who care now. `(Free)`
+* [RadarMakers](https://radarmakers.com) – Free catalog where indie makers list products, reviewed by hand and rated by visitors. `(Free)`
 
 #### 👾 Our favorite Starting Launch Platform: Crowdstax
 

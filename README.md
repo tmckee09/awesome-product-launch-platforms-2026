@@ -16,6 +16,7 @@
 * [Launching Next](https://www.launchingnext.com) – List your project for free exposure.
 * [Open Launch](https://open-launch.com/) - Opensource alternative to ProductHunt `(Free)`
 * [PeerPush](https://peerpush.net/) - Get instant visibility for your product. Be discovered by people who care now. `(Free)`
+* [RankInPublic](https://rankinpublic.xyz/agents) – Curated SaaS directory & weekly tournament launchpad (DR 55) with a keyless Agent API (`/api/agent/submit`, `/llms.txt`). `(Free)`
 
 #### 👾 Our favorite Starting Launch Platform: Crowdstax
 
